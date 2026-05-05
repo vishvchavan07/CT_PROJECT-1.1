@@ -1,0 +1,82 @@
+[
+  {
+    "question": "how to block card",
+    "keywords": ["block card", "lost card", "stolen card", "card stolen"],
+    "answer": "Go to 'Cards' section in your app, select your card, and tap 'Block Card'. You can also call 1800-BLOCK-NOW for immediate assistance."
+  },
+  {
+    "question": "check balance",
+    "keywords": ["check balance", "account balance", "my balance", "how much money"],
+    "answer": "You can view your balance on the home dashboard of the app or SMS 'BAL <AccountNo>' to 56767."
+  },
+  {
+    "question": "upi payment issue",
+    "keywords": ["upi", "payment failed", "transaction failed", "gpay", "phonepe"],
+    "answer": "If a UPI payment failed but money was deducted, it will usually be refunded within 3-5 working days. Check 'Transaction History' for the UTR number."
+  },
+  {
+    "question": "loan eligibility",
+    "keywords": ["loan", "home loan", "personal loan", "eligibility", "borrow"],
+    "answer": "Loan eligibility depends on your credit score (CIBIL) and monthly income. You can check your pre-approved loans in the 'Loans' tab."
+  },
+  {
+    "question": "apply for credit card",
+    "keywords": ["credit card", "new card", "apply card", "platinum card", "rewards"],
+    "answer": "You can apply for a new credit card via the 'Products' section in the app. Ensure your KYC is updated for faster processing."
+  },
+  {
+    "question": "atm withdrawal limit",
+    "keywords": ["atm limit", "withdraw limit", "daily limit", "cash limit"],
+    "answer": "Standard daily ATM withdrawal limit is ₹25,000 for Classic cards and ₹50,000 for Platinum cards. This can be customized in App Settings."
+  },
+  {
+    "question": "kyc update",
+    "keywords": ["kyc", "update kyc", "aadhaar link", "re-kyc", "documents"],
+    "answer": "You can complete your Re-KYC via Video KYC in the app or by visiting your nearest branch with your Aadhaar and PAN card."
+  },
+  {
+    "question": "forgot pin",
+    "keywords": ["forgot pin", "reset pin", "atm pin", "change pin"],
+    "answer": "You can reset your ATM or App PIN using the 'Forgot PIN' option on the login screen or via the 'Security' settings in the app."
+  },
+  {
+    "question": "opening new account",
+    "keywords": ["new account", "saving account", "open account", "current account"],
+    "answer": "You can open a digital savings account instantly using your Aadhaar and PAN via our website or the 'Open Account' feature in the app."
+  },
+  {
+    "question": "interest rates",
+    "keywords": ["interest rate", "fd rate", "savings rate", "roi"],
+    "answer": "Our current Savings Account interest rate is 3.5% p.a. Fixed Deposit (FD) rates range from 6.0% to 7.5% depending on the tenure."
+  },
+  {
+    "question": "fixed deposit",
+    "keywords": ["fixed deposit", "fd", "recurring deposit", "rd", "invest"],
+    "answer": "You can start an FD with as little as ₹5,000 via the 'Investments' tab. Tax-saver FDs have a lock-in period of 5 years."
+  },
+  {
+    "question": "international transactions",
+    "keywords": ["international", "abroad", "foreign", "overseas", "global"],
+    "answer": "To use your card abroad, enable 'International Transactions' under Card Settings -> Usage Limits in the app."
+  },
+  {
+    "question": "change phone number",
+    "keywords": ["mobile number", "change phone", "update number", "contact details"],
+    "answer": "For security reasons, mobile number updates must be done at an ATM or by visiting your home branch with a valid ID proof."
+  },
+  {
+    "question": "cheque book request",
+    "keywords": ["cheque book", "checkbook", "request cheque"],
+    "answer": "You can request a new cheque book under the 'Services' tab. It will be delivered to your registered address within 7-10 working days."
+  },
+  {
+    "question": "minimum balance",
+    "keywords": ["minimum balance", "mab", "avg balance", "penalty"],
+    "answer": "The Monthly Average Balance (MAB) requirement for Urban branches is ₹5,000. Failure to maintain this may attract a small penalty fee."
+  },
+  {
+    "question": "customer care",
+    "keywords": ["customer care", "support", "help desk", "helpline", "call bank"],
+    "answer": "You can reach our 24/7 customer support at 1800-123-4567 or email us at support@finassist.com."
+  }
+]

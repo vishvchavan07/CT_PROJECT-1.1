@@ -1,0 +1,30 @@
+[
+  {
+    "topic": "Interest Rates",
+    "content": "Savings Account interest is 4.0% p.a. Fixed Deposit (FD) rates: 1 year is 7.5%, 3 years is 8.0%, and 5 years (tax saver) is 7.2%. Senior citizens get an additional 0.50% on all FD tenures."
+  },
+  {
+    "topic": "KYC & Documentation",
+    "content": "To open a New Savings Account, the following documents are mandatory: 1. Aadhaar Card (with mobile link), 2. PAN Card, 3. Address proof (Electricity bill or Passport if Aadhaar address is different). Digital KYC can be done via Video-Call."
+  },
+  {
+    "topic": "Transaction Limits & Charges",
+    "content": "ATM Withdrawal Limit: ₹50,000 per day. UPI Transaction Limit: ₹1,00,000 per day. IMPS Charges: Up to ₹1,000 is free; ₹1,001 to ₹1,00,000 is ₹5 + GST."
+  },
+  {
+    "topic": "Loan Products",
+    "content": "Home Loans start at 8.40% ROI. Personal Loans start at 10.50% ROI. Car Loans are available at a fixed rate of 9.25% for a tenure up to 7 years. Gold Loans are processed in 30 minutes at 1% monthly interest."
+  },
+  {
+    "topic": "Digital Banking Support",
+    "content": "For blocking your Debit Card, SMS 'BLOCK' to 567676 or use the 'FinAssist Mobile App'. Our 24/7 Customer Care number is 1800-425-1111."
+  },
+  {
+    "topic": "Bank Timings",
+    "content": "Branch working hours are 10:00 AM to 4:00 PM from Monday to Saturday. The bank is closed on the 2nd and 4th Saturdays of every month and all public holidays."
+  },
+  {
+    "topic": "Credit Cards",
+    "content": "Our 'Titanium Plus' Credit Card offers 5% cashback on all utility bills and 2 Reward Points for every ₹100 spent. Joining fee is ₹499 (waived on spending ₹10,000 in the first 90 days)."
+  }
+]

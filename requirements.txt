@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+httpx
+faiss-cpu
+numpy
+langchain
+langchain-huggingface
+langchain-community
+langchain-core

@@ -1,0 +1,143 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+  
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: #050505;
+    color: #E5E7EB;
+    font-family: 'Outfit', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+  }
+
+  /* Custom minimal scrollbar */
+  *::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  *::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 10px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+  *::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.15);
+    background-clip: content-box;
+  }
+}
+
+/* Utilities */
+@utility scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+@utility animate-slide-up {
+  animation: slide-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@utility animate-fade-in {
+  animation: fade-in 1s ease-out forwards;
+}
+
+@utility animate-pulse-glow {
+  animation: pulse-glow 4s infinite alternate ease-in-out;
+}
+
+@keyframes slide-up {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pulse-glow {
+  from { box-shadow: 0 0 20px rgba(99, 102, 241, 0.1); }
+  to { box-shadow: 0 0 40px rgba(99, 102, 241, 0.3); }
+}
+
+/* Background Mesh Animations */
+@keyframes mesh-1 {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(100px, 50px) scale(1.1); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+@keyframes mesh-2 {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-80px, -40px) scale(1.2); }
+  100% { transform: translate(0, 0) scale(1); }
+}
+@keyframes mesh-3 {
+  0% { transform: translate(0, 0) scale(1.1); }
+  50% { transform: translate(60px, -60px) scale(0.9); }
+  100% { transform: translate(0, 0) scale(1.1); }
+}
+
+.animate-mesh-1 { animation: mesh-1 20s infinite ease-in-out; }
+.animate-mesh-2 { animation: mesh-2 25s infinite ease-in-out; }
+.animate-mesh-3 { animation: mesh-3 18s infinite ease-in-out; }
+
+/* Glassmorphism */
+.glass {
+  background: rgba(10, 10, 10, 0.4);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: linear-gradient(165deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+/* Shadows */
+.shadow-neon {
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.4), 0 0 40px rgba(99, 102, 241, 0.2);
+}
+
+.shadow-high-end {
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8);
+}
+
+/* Antigravity Easter Egg (Preserved) */
+@keyframes ag-shake {
+  0%,  100% { transform: translate(0, 0) rotate(0deg); }
+  15% { transform: translate(-7px, 2px) rotate(-1deg); }
+  30% { transform: translate(6px, -2px) rotate(0.8deg); }
+  45% { transform: translate(-4px, 3px) rotate(-0.5deg); }
+  60% { transform: translate(5px, -1px) rotate(0.6deg); }
+  75% { transform: translate(-3px, 2px) rotate(-0.3deg); }
+  90% { transform: translate(3px, 0) rotate(0.2deg); }
+}
+
+.ag-shake {
+  animation: ag-shake 0.42s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+body.floating {
+  cursor: crosshair;
+}
+
